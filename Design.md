@@ -35,6 +35,9 @@ hawq_backup/
 ```
 
 All the code related to this feature should be located in `hawqbackup` module. The script `main.py` is the responsible for parsing command line arguments and executing backup or restore action; this module is the one that executes and does actual work.
+
 The script `backup.py` should contain all the logic related to backup data and metadata. It is also responsible for assigning a backup ID if not provided, preparing the folders in HDFS and creating the external tables. This script may also cleanup all the database objects created during backup operations, in either successful or error scenarios.
+
 The script `restore.py` should contain all the logic related to restore data and metadata. It is responsible for restoring the database objects into a target database and loading the data from external tables pointing to backup files.
+
 The script `hawqlogger.py` is a common logger for other scripts. The aim is to use a common logging format among all the scripts.

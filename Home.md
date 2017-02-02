@@ -1,5 +1,11 @@
 Welcome to the hdb-backup wiki! We are starting slowly but surely.
 
+## Installation
+
+The recommended installation is through `pip` and a wheel file. In the release, there will be a `.whl` file. Simple run `pip install <hdbbackup-wheel-file.whl>` and let `pip` handle all the dependencies for you. You need internet connection for this.
+
+Alternatively, you can download the source code with something like `git clone https://github.com/Zerpet/hdb-backup` and run `python setup.py install`, but this will not handle the dependencies for you. You will have to install the other dependencies (listed in README file) to make it work.
+
 ## Usage
 ### Backup mode
 
